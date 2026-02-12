@@ -1,0 +1,11 @@
+windows_vms:
+  
+
+linux_vms:
+  
+
+network_interfaces:
+
+attach_managed_disks:
+
+disk_init:
